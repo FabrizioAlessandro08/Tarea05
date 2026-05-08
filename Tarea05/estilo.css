@@ -1,0 +1,43 @@
+* {
+    #cabecera {
+        display: flex;
+        justify-content: left;
+    }
+
+    #logo {
+        display: flex;
+        justify-content: left;
+        width: 100px;
+        height: 100px;
+    }
+
+    #contenido {
+        border: 2px solid black;
+    }
+
+    .articulo h3 {
+        color: blue;
+    }
+
+    .articulo {
+        margin: 25px;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 25px;
+    }
+
+    #titulo {
+        font-size: 30px;
+    }
+
+    #menu {
+        display: flex;
+        justify-content: space-between;
+        margin: 40px;
+        padding: 40px;
+        font-size: 17px;
+    }
+    #menu a{
+        text-decoration: none;
+        color: black;
+    }
+}
